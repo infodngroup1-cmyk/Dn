@@ -247,28 +247,55 @@
             color: var(--blue-soft);
             background: white;
         }
+
+        /* ----- Hero Logo Card – circular MD photo ----- */
         .hero-logo-card {
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
         }
         .hero-logo-box {
-            width: 300px;
-            height: 300px;
-            border-radius: 40px;
-            background: rgba(255, 255, 255, 0.85);
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(6px);
-            padding: 48px;
-            box-shadow: 0 24px 64px rgba(26, 43, 76, 0.10);
+            padding: 8px;
+            box-shadow: 0 20px 60px rgba(26, 43, 76, 0.15);
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 1px solid rgba(255, 255, 255, 0.5);
+            border: 3px solid rgba(255, 255, 255, 0.8);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .hero-logo-box:hover {
+            transform: scale(1.02);
+            box-shadow: 0 28px 72px rgba(26, 43, 76, 0.20);
         }
         .hero-logo-box img {
             width: 100%;
             height: 100%;
-            object-fit: contain;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .hero-logo-caption {
+            margin-top: 16px;
+            text-align: center;
+            color: var(--navy);
+            font-weight: 700;
+            font-size: 16px;
+            letter-spacing: 0.3px;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(4px);
+            padding: 8px 22px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .hero-logo-caption span {
+            color: var(--blue-soft);
+            font-weight: 800;
         }
 
         /* ----- sections (light) ----- */
@@ -563,7 +590,7 @@
             box-shadow: 0 10px 28px rgba(63, 158, 124, 0.30);
         }
 
-        /* ----- footer (light, contact removed) ----- */
+        /* ----- footer (light) ----- */
         .footer {
             background: #f2f6fc;
             color: var(--navy);
@@ -597,6 +624,13 @@
             color: #3b5678;
             font-size: 13px;
             text-align: right;
+        }
+        .footer-right a {
+            color: var(--blue-soft);
+            font-weight: 600;
+        }
+        .footer-right a:hover {
+            color: var(--green-soft);
         }
 
         /* ----- responsive ----- */
@@ -637,10 +671,14 @@
                 justify-content: center;
             }
             .hero-logo-box {
-                width: 230px;
-                height: 230px;
-                padding: 32px;
+                width: 220px;
+                height: 220px;
+                padding: 6px;
                 margin: 0 auto;
+            }
+            .hero-logo-caption {
+                font-size: 14px;
+                padding: 6px 18px;
             }
             .about-grid {
                 grid-template-columns: 1fr;
@@ -660,10 +698,20 @@
                 display: none;
             }
             .hero-container {
-                padding: 60px 18px 70px;
+                padding: 50px 18px 60px;
             }
             .hero h1 {
-                font-size: 38px;
+                font-size: 34px;
+            }
+            .hero-logo-box {
+                width: 180px;
+                height: 180px;
+                padding: 4px;
+            }
+            .hero-logo-caption {
+                font-size: 13px;
+                padding: 5px 14px;
+                margin-top: 12px;
             }
             .section {
                 padding: 60px 18px;
@@ -700,8 +748,7 @@
                 <li><a href="about.php">About</a></li>
                 <li><a href="services.php">Services</a></li>
                 <li><a href="contact.php">Contact</a></li>
-                <!-- Contact link removed from nav as requested -->
-                <!-- Time displayed inline with nav, styled like a nav link -->
+                <!-- Time displayed inline with nav -->
                 <li class="nav-time">
                     <i class="fa-regular fa-clock"></i>
                     <span id="currentTime">--</span>
@@ -732,7 +779,11 @@
         </div>
         <div class="hero-logo-card">
             <div class="hero-logo-box">
-                <img src="image/dngroup.png" alt="DN-Group logo" />
+                <img src="image/david.png" alt="Managing Director - DN Group" />
+            </div>
+            <div class="hero-logo-caption">
+                <i class="fa-regular fa-user" style="color: var(--blue-soft); margin-right: 6px;"></i>
+                Managing Director <span>·</span> DN Group
             </div>
         </div>
     </div>
@@ -860,7 +911,7 @@
             <strong>DN-Group of Innovators</strong>
         </div>
         <div class="footer-right">
-            <a href="mailto:info.dngroup1@gmail.com" style="color: var(--blue-soft); font-weight: 600;">info.dngroup1@gmail.com</a> &nbsp; • &nbsp; 
+            <a href="mailto:info.dngroup1@gmail.com">info.dngroup1@gmail.com</a> &nbsp; • &nbsp; 
             Powered by DN-Group &nbsp; • &nbsp; All rights reserved
         </div>
     </div>
