@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="DN-Group of Innovators – About us, mission, values and ICT solutions." />
     <title>About · DN-Group</title>
-    <!-- favicon -->
-    <link rel="icon" type="image/png" href="image/dngroup.png" />
-    <link rel="apple-touch-icon" href="image/dngroup.png" />
+    <!-- favicon - now pointing directly to logo.png -->
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="apple-touch-icon" href="logo.png" />
     <!-- Google Fonts & FontAwesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -553,6 +553,52 @@
                 text-align: center;
             }
         }
+
+        /* ===== PROFESSIONAL POLISH – LOGO & HEADER ENHANCEMENTS ===== */
+        .navbar {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(230, 236, 243, 0.8);
+            box-shadow: 0 2px 20px rgba(18, 34, 58, 0.02);
+        }
+        .logo img {
+            width: 52px;
+            height: 52px;
+            filter: drop-shadow(0 2px 8px rgba(59, 155, 199, 0.12));
+            transition: transform 0.25s ease;
+        }
+        .logo:hover img {
+            transform: scale(1.02);
+        }
+        .logo-name {
+            background: linear-gradient(135deg, var(--navy) 0%, #2a4a7a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+        }
+        .footer-brand img {
+            filter: grayscale(0.2);
+            opacity: 0.9;
+        }
+        .nav-links a {
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--blue-soft);
+            transition: width 0.25s ease;
+        }
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
     </style>
 </head>
 <body>
@@ -561,7 +607,8 @@
 <header class="navbar">
     <div class="nav-container">
         <a href="index.php" class="logo">
-            <img src="image/dngroup.png" alt="DN-Group" />
+            <!-- Logo path updated to just logo.png -->
+            <img src="logo.png" alt="DN-Group" />
             <span class="logo-name">DN-GROUP</span>
         </a>
         <nav>
@@ -679,7 +726,8 @@
 <footer class="footer">
     <div class="footer-container">
         <div class="footer-brand">
-            <img src="image/dngroup.png" alt="DN-Group" />
+            <!-- Logo path updated -->
+            <img src="logo.png" alt="DN-Group" />
             <strong>DN-Group of Innovators</strong>
         </div>
         <div class="footer-right">

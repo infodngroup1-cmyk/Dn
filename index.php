@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="DN-Group of Innovators – ICT solutions for modern business." />
     <title>DN-Group · Innovators</title>
-    <!-- favicon (browser logo) from image folder -->
-    <link rel="icon" type="image/png" href="image/dngroup.png" />
-    <link rel="apple-touch-icon" href="image/dngroup.png" />
+    <!-- favicon (browser logo) - now pointing directly to logo.png -->
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="apple-touch-icon" href="logo.png" />
     <!-- Google Fonts & FontAwesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -731,6 +731,67 @@
                 text-align: center;
             }
         }
+
+        /* ===== PROFESSIONAL POLISH – LOGO & HEADER ENHANCEMENTS ===== */
+        .navbar {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(230, 236, 243, 0.8);
+            box-shadow: 0 2px 20px rgba(18, 34, 58, 0.02);
+        }
+        .logo img {
+            width: 52px;
+            height: 52px;
+            filter: drop-shadow(0 2px 8px rgba(59, 155, 199, 0.12));
+            transition: transform 0.25s ease;
+        }
+        .logo:hover img {
+            transform: scale(1.02);
+        }
+        .logo-name {
+            background: linear-gradient(135deg, var(--navy) 0%, #2a4a7a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+        }
+        .hero-logo-box {
+            background: rgba(255, 255, 255, 0.96);
+            box-shadow: 0 24px 64px rgba(26, 43, 76, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+            border: 4px solid white;
+        }
+        .hero-logo-box img {
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .service-card::before {
+            background: linear-gradient(90deg, var(--blue-soft) 0%, var(--green-soft) 100%);
+            height: 4px;
+        }
+        .footer-brand img {
+            filter: grayscale(0.2);
+            opacity: 0.9;
+        }
+        .btn {
+            letter-spacing: 0.2px;
+        }
+        .nav-links a {
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--blue-soft);
+            transition: width 0.25s ease;
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
     </style>
 </head>
 <body>
@@ -739,7 +800,8 @@
 <header class="navbar">
     <div class="nav-container">
         <a href="index.php" class="logo">
-            <img src="image/dngroup.png" alt="DN-Group" />
+            <!-- Logo path updated to just logo.png -->
+            <img src="logo.png" alt="DN-Group" />
             <span class="logo-name">DN-GROUP</span>
         </a>
         <nav>
@@ -779,7 +841,8 @@
         </div>
         <div class="hero-logo-card">
             <div class="hero-logo-box">
-                <img src="image/david.png" alt="Managing Director - DN Group" />
+                <!-- Updated david.png path -->
+                <img src="david.png" alt="Managing Director - DN Group" />
             </div>
             <div class="hero-logo-caption">
                 <i class="fa-regular fa-user" style="color: var(--blue-soft); margin-right: 6px;"></i>
@@ -805,7 +868,8 @@
             </div>
             <div class="about-visual">
                 <div class="about-visual-content">
-                    <img src="image/dngroup.png" alt="DN-Group" />
+                    <!-- Updated logo path -->
+                    <img src="logo.png" alt="DN-Group" />
                     <h3>DN-Group of Innovators</h3>
                     <p>ICT INNOVATORS</p>
                 </div>
@@ -907,7 +971,8 @@
 <footer class="footer">
     <div class="footer-container">
         <div class="footer-brand">
-            <img src="image/dngroup.png" alt="DN-Group" />
+            <!-- Updated logo path -->
+            <img src="logo.png" alt="DN-Group" />
             <strong>DN-Group of Innovators</strong>
         </div>
         <div class="footer-right">
